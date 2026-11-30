@@ -1,6 +1,6 @@
 {
-  "citations": 707,
-  "citations_recent": 601,
+  "citations": 709,
+  "citations_recent": 603,
   "h_index": 16,
   "h_index_recent": 15,
   "i10_index": 25,
@@ -37,10 +37,10 @@
     "Casiraghi2025pasta",
     "bilucaglia2025c",
     "pasta2023",
+    "Gannuscio2025",
     "casiraghi2025neuronudge",
     "bilucaglia2022",
     "Tressoldi2014b",
-    "Gannuscio2025",
     "Bellati2023aip",
     "fici2026scirep",
     "fici2026",
@@ -75,7 +75,7 @@
       "bibtex_key": "zito2021",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:VOx2b1Wkg3QC",
-      "citations": 71,
+      "citations": 72,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:VOx2b1Wkg3QC",
       "publication": "Frontiers in Psychology 12, 1784, 2021",
       "title": "Assessing the emotional response in social communication: the role of neuromarketing",
@@ -388,6 +388,17 @@
       "year": "2023"
     },
     {
+      "authors": "R Gannuscio, G Gifuni, G Maniaci, D Bongiorno, S Indelicato, C Lino, ...",
+      "bibtex_key": "Gannuscio2025",
+      "bibtex_match_score": 0.977,
+      "citation_id": "RvAqXUIAAAAJ:sJsF-0ZLhtgC",
+      "citations": 5,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:sJsF-0ZLhtgC",
+      "publication": "Foods 14 (19), 3334, 2025",
+      "title": "Fresh Pecorino Cheese Produced by Ewes Fed Silage with Prickly Pear By-Products: VOC, Chemical, and Sensory Characteristics Detected with a Neuro-Sensory Approach Combining EEG …",
+      "year": "2025"
+    },
+    {
       "authors": "C Casiraghi, S Chiarelli, G Gifuni, A Fici, M Bilucaglia, AC Jacomuzzi, ...",
       "bibtex_key": "casiraghi2025neuronudge",
       "bibtex_match_score": 1.0,
@@ -419,17 +430,6 @@
       "publication": "Available at SSRN: https://ssrn.com/abstract=2423852, 2014",
       "title": "Brain-to-brain (mind-to-mind) interaction at distance: a pilot study",
       "year": "2014"
-    },
-    {
-      "authors": "R Gannuscio, G Gifuni, G Maniaci, D Bongiorno, S Indelicato, C Lino, ...",
-      "bibtex_key": "Gannuscio2025",
-      "bibtex_match_score": 0.977,
-      "citation_id": "RvAqXUIAAAAJ:sJsF-0ZLhtgC",
-      "citations": 4,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:sJsF-0ZLhtgC",
-      "publication": "Foods 14 (19), 3334, 2025",
-      "title": "Fresh Pecorino Cheese Produced by Ewes Fed Silage with Prickly Pear By-Products: VOC, Chemical, and Sensory Characteristics Detected with a Neuro-Sensory Approach Combining EEG …",
-      "year": "2025"
     },
     {
       "authors": "M Bellati, M Bilucaglia, C Casiraghi, A Fici, F Rivetti, G Rondi",
@@ -896,7 +896,7 @@
       "bibtex_key": "zito2021",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:VOx2b1Wkg3QC",
-      "citations": 71,
+      "citations": 72,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:VOx2b1Wkg3QC",
       "publication": "Frontiers in Psychology 12, 1784, 2021",
       "title": "Assessing the emotional response in social communication: the role of neuromarketing",
@@ -947,5 +947,5 @@
       "year": "2022"
     }
   ],
-  "updated_at": "2026-11-27T10:07:07+00:00"
+  "updated_at": "2026-11-30T15:23:25+00:00"
 }
