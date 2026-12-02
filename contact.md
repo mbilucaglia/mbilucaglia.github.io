@@ -30,7 +30,7 @@ permalink: /contact/
   {%- endif -%}
   <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57188983512">Scopus</a></li>
   <li><a href="https://www.webofscience.com/wos/author/record/HNC-3309-2023">Web of Science</a></li>
-  <li><a href="https://scholargps.com/mentorship/51923485347069/marco-bilucaglia">ScholarGPS</a><\li>
+  <li><a href="https://scholargps.com/scholars/51923485347069">ScholarGPS</a><\li>
   <li><a href="https://www.researchgate.net/profile/Marco-Bilucaglia">ResearchGate</a></li>
   <li><a href="https://loop.frontiersin.org/people/1132815">Loop</a></li>
   <li><a href="https://sciprofiles.com/profile/marco-bilucaglia/">SciProfiles</a></li>
