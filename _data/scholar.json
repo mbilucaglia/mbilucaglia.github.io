@@ -1,6 +1,6 @@
 {
-  "citations": 709,
-  "citations_recent": 603,
+  "citations": 719,
+  "citations_recent": 613,
   "h_index": 16,
   "h_index_recent": 15,
   "i10_index": 25,
@@ -25,20 +25,20 @@
     "Russo2021b",
     "Bilucaglia2019b",
     "Tressoldi2014b",
+    "bilucaglia2024",
     "valesi2023",
     "Russo2021",
-    "bilucaglia2024",
     "accardi2025",
     "bilucaglia2025ACAIN",
-    "bilucaglia2025a",
     "Bilucaglia2021",
+    "bilucaglia2025a",
     "Gabrielli2020",
     "Laureanti2021",
     "Casiraghi2025pasta",
     "bilucaglia2025c",
+    "casiraghi2025neuronudge",
     "pasta2023",
     "Gannuscio2025",
-    "casiraghi2025neuronudge",
     "bilucaglia2022",
     "Tressoldi2014b",
     "Bellati2023aip",
@@ -75,7 +75,7 @@
       "bibtex_key": "zito2021",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:VOx2b1Wkg3QC",
-      "citations": 72,
+      "citations": 73,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:VOx2b1Wkg3QC",
       "publication": "Frontiers in Psychology 12, 1784, 2021",
       "title": "Assessing the emotional response in social communication: the role of neuromarketing",
@@ -86,7 +86,7 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 51,
+      "citations": 52,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
@@ -119,7 +119,7 @@
       "bibtex_key": "russo2022",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:7T2F9Uy0os0C",
-      "citations": 39,
+      "citations": 40,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:7T2F9Uy0os0C",
       "publication": "Foods 11 (15), 2349, 2022",
       "title": "The Role of the Emotional Sequence in the Communication of the Territorial Cheeses: A Neuromarketing Approach",
@@ -130,7 +130,7 @@
       "bibtex_key": "micheletto2025",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 35,
+      "citations": 36,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
       "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
       "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
@@ -174,7 +174,7 @@
       "bibtex_key": "Zito2021b",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:XiVPGOgt02cC",
-      "citations": 29,
+      "citations": 30,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:XiVPGOgt02cC",
       "publication": "Frontiers in Psychology 12, 673012, 2021",
       "title": "Job assessment through bioelectrical measures: a Neuromanagement perspective",
@@ -196,7 +196,7 @@
       "bibtex_key": "Bilucaglia2020b",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:rO6llkc54NcC",
-      "citations": 26,
+      "citations": 27,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:rO6llkc54NcC",
       "publication": "HardwareX 8 (C), e00125, 2020",
       "title": "ESB: a low-cost EEG Synchronization Box",
@@ -247,6 +247,17 @@
       "year": "2014"
     },
     {
+      "authors": "M Bilucaglia, M Zito, A Fici, C Casiraghi, F Rivetti, M Bellati, V Russo",
+      "bibtex_key": "bilucaglia2024",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:LI9QrySNdTsC",
+      "citations": 15,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:LI9QrySNdTsC",
+      "publication": "Frontiers in Human Neuroscience 18, 1347327, 2024",
+      "title": "I DARE: IULM Dataset of Affective Responses",
+      "year": "2024"
+    },
+    {
       "authors": "R Valesi, G Gabrielli, M Zito, M Bellati, M Bilucaglia, A Caponetto, A Fici, ...",
       "bibtex_key": "valesi2023",
       "bibtex_match_score": 1.0,
@@ -278,17 +289,6 @@
       "year": "2018"
     },
     {
-      "authors": "M Bilucaglia, M Zito, A Fici, C Casiraghi, F Rivetti, M Bellati, V Russo",
-      "bibtex_key": "bilucaglia2024",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:LI9QrySNdTsC",
-      "citations": 14,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:LI9QrySNdTsC",
-      "publication": "Frontiers in Human Neuroscience 18, 1347327, 2024",
-      "title": "I DARE: IULM Dataset of Affective Responses",
-      "year": "2024"
-    },
-    {
       "authors": "S Accardi, C Campo, M Bilucaglia, M Zito, M Caccamo, V Russo",
       "bibtex_key": "accardi2025",
       "bibtex_match_score": 0.92,
@@ -311,6 +311,17 @@
       "year": "2025"
     },
     {
+      "authors": "M Bilucaglia, R Laureanti, M Zito, R Circi, A Fici, V Russo, LT Mainardi",
+      "bibtex_key": "Bilucaglia2021",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:PELIpwtuRlgC",
+      "citations": 11,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:PELIpwtuRlgC",
+      "publication": "2021 43rd Annual International Conference of the IEEE Engineering in …, 2021",
+      "title": "It’s a Question of Methods: Computational Factors Influencing the Frontal Asymmetry in Measuring the Emotional Valence",
+      "year": "2021"
+    },
+    {
       "authors": "M Bilucaglia, M Bellati, A Fici, V Russo, M Zito",
       "bibtex_key": "bilucaglia2025a",
       "bibtex_match_score": 1.0,
@@ -320,17 +331,6 @@
       "publication": "Frontiers in Human Neuroscience 19, 1661214, 2025",
       "title": "Tuning into Flavour: Predicting Coffee Sensory Attributes from EEG with Boosted-Tree Regression Models",
       "year": "2025"
-    },
-    {
-      "authors": "M Bilucaglia, R Laureanti, M Zito, R Circi, A Fici, V Russo, LT Mainardi",
-      "bibtex_key": "Bilucaglia2021",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:PELIpwtuRlgC",
-      "citations": 10,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:PELIpwtuRlgC",
-      "publication": "2021 43rd Annual International Conference of the IEEE Engineering in …, 2021",
-      "title": "It’s a Question of Methods: Computational Factors Influencing the Frontal Asymmetry in Measuring the Emotional Valence",
-      "year": "2021"
     },
     {
       "authors": "G Gabrielli, M Bilucaglia, M Zito, R Laureanti, A Caponetto, R Circi, A Fici, ...",
@@ -359,7 +359,7 @@
       "bibtex_key": "Casiraghi2025pasta",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:tH6gc1N1XXoC",
-      "citations": 7,
+      "citations": 8,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:tH6gc1N1XXoC",
       "publication": "Current Psychology 44 (18), 15183-15199, 2025",
       "title": "Processing every bite: A neuroscientific analysis of the eating experience and its cognitive and emotional dynamics",
@@ -374,6 +374,17 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:nVrZBo8bIpAC",
       "publication": "Frontiers in Human Neuroscience 19, 1638225, 2025",
       "title": "Editorial: Machine-Learning/Deep-Learning methods in Neuromarketing and Consumer Neuroscience",
+      "year": "2025"
+    },
+    {
+      "authors": "C Casiraghi, S Chiarelli, G Gifuni, A Fici, M Bilucaglia, AC Jacomuzzi, ...",
+      "bibtex_key": "casiraghi2025neuronudge",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:gVv57TyPmFsC",
+      "citations": 6,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:gVv57TyPmFsC",
+      "publication": "PloS one 20 (6), e0325804, 2025",
+      "title": "How to nudge students toward healthier snacks? Consumer neuroscience insights on multisensory nudge interventions in university vending machines",
       "year": "2025"
     },
     {
@@ -396,17 +407,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:sJsF-0ZLhtgC",
       "publication": "Foods 14 (19), 3334, 2025",
       "title": "Fresh Pecorino Cheese Produced by Ewes Fed Silage with Prickly Pear By-Products: VOC, Chemical, and Sensory Characteristics Detected with a Neuro-Sensory Approach Combining EEG …",
-      "year": "2025"
-    },
-    {
-      "authors": "C Casiraghi, S Chiarelli, G Gifuni, A Fici, M Bilucaglia, AC Jacomuzzi, ...",
-      "bibtex_key": "casiraghi2025neuronudge",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:gVv57TyPmFsC",
-      "citations": 5,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:gVv57TyPmFsC",
-      "publication": "PloS one 20 (6), e0325804, 2025",
-      "title": "How to nudge students toward healthier snacks? Consumer neuroscience insights on multisensory nudge interventions in university vending machines",
       "year": "2025"
     },
     {
@@ -896,7 +896,7 @@
       "bibtex_key": "zito2021",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:VOx2b1Wkg3QC",
-      "citations": 72,
+      "citations": 73,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:VOx2b1Wkg3QC",
       "publication": "Frontiers in Psychology 12, 1784, 2021",
       "title": "Assessing the emotional response in social communication: the role of neuromarketing",
@@ -907,7 +907,7 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 51,
+      "citations": 52,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
@@ -940,12 +940,12 @@
       "bibtex_key": "russo2022",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:7T2F9Uy0os0C",
-      "citations": 39,
+      "citations": 40,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:7T2F9Uy0os0C",
       "publication": "Foods 11 (15), 2349, 2022",
       "title": "The Role of the Emotional Sequence in the Communication of the Territorial Cheeses: A Neuromarketing Approach",
       "year": "2022"
     }
   ],
-  "updated_at": "2026-12-01T10:56:02+00:00"
+  "updated_at": "2026-12-07T17:53:44+00:00"
 }
