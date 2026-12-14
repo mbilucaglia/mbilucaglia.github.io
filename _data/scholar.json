@@ -1,6 +1,6 @@
 {
-  "citations": 719,
-  "citations_recent": 613,
+  "citations": 725,
+  "citations_recent": 618,
   "h_index": 16,
   "h_index_recent": 15,
   "i10_index": 25,
@@ -13,8 +13,8 @@
     "fici2024",
     "Laureanti2020",
     "Giroldini2016b",
-    "russo2022",
     "micheletto2025",
+    "russo2022",
     "Bilucaglia2020a",
     "Giroldini2016",
     "zito2022",
@@ -86,7 +86,7 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 52,
+      "citations": 53,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
@@ -115,6 +115,17 @@
       "year": "2016"
     },
     {
+      "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
+      "bibtex_key": "micheletto2025",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "citations": 41,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
+      "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
+      "year": "2025"
+    },
+    {
       "authors": "V Russo, M Bilucaglia, R Circi, M Bellati, R Valesi, R Laureanti, G Licitra, ...",
       "bibtex_key": "russo2022",
       "bibtex_match_score": 1.0,
@@ -124,17 +135,6 @@
       "publication": "Foods 11 (15), 2349, 2022",
       "title": "The Role of the Emotional Sequence in the Communication of the Territorial Cheeses: A Neuromarketing Approach",
       "year": "2022"
-    },
-    {
-      "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
-      "bibtex_key": "micheletto2025",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 36,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
-      "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
-      "year": "2025"
     },
     {
       "authors": "M Bilucaglia, GM Duma, G Mento, L Semenzato, PE Tressoldi",
@@ -888,7 +888,7 @@
     "fici2024",
     "Laureanti2020",
     "Giroldini2016b",
-    "russo2022"
+    "micheletto2025"
   ],
   "top_cited_papers": [
     {
@@ -907,7 +907,7 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 52,
+      "citations": 53,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
@@ -936,16 +936,16 @@
       "year": "2016"
     },
     {
-      "authors": "V Russo, M Bilucaglia, R Circi, M Bellati, R Valesi, R Laureanti, G Licitra, ...",
-      "bibtex_key": "russo2022",
+      "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
+      "bibtex_key": "micheletto2025",
       "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:7T2F9Uy0os0C",
-      "citations": 40,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:7T2F9Uy0os0C",
-      "publication": "Foods 11 (15), 2349, 2022",
-      "title": "The Role of the Emotional Sequence in the Communication of the Territorial Cheeses: A Neuromarketing Approach",
-      "year": "2022"
+      "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "citations": 41,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
+      "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
+      "year": "2025"
     }
   ],
-  "updated_at": "2026-12-07T17:53:44+00:00"
+  "updated_at": "2026-12-14T22:38:06+00:00"
 }
