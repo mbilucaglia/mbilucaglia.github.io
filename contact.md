@@ -26,7 +26,7 @@ permalink: /contact/
     <li><a href="{{ site.data.profile.links.orcid }}">ORCID</a></li>
   {%- endif -%}
   {%- if site.data.profile.links.google_scholar -%}
-    <li><a href="{{ site.data.profile.links.google_scholar }}">Google Scholar</a></li>
+    <li><a href="{{ site.data.profile.google_scholar }}">Google Scholar</a></li>
   {%- endif -%}
   <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57188983512">Scopus</a></li>
   <li><a href="https://www.webofscience.com/wos/author/record/HNC-3309-2023">Web of Science</a></li>
