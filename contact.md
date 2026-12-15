@@ -22,10 +22,10 @@ permalink: /contact/
 ## Profiles
 
 <ul class="compact-list">
-  {%- if site.data.profile.links.orcid -%}
-    <li><a href="{{ site.data.profile.links.orcid }}">ORCID</a></li>
+  {%- if site.data.profile.orcid -%}
+    <li><a href="{{ site.data.profile.orcid }}">ORCID</a></li>
   {%- endif -%}
-  {%- if site.data.profile.links.google_scholar -%}
+  {%- if site.data.profile.google_scholar -%}
     <li><a href="{{ site.data.profile.google_scholar }}">Google Scholar</a></li>
   {%- endif -%}
   <li><a href="https://www.scopus.com/authid/detail.uri?authorId=57188983512">Scopus</a></li>
@@ -34,8 +34,8 @@ permalink: /contact/
   <li><a href="https://www.researchgate.net/profile/Marco-Bilucaglia">ResearchGate</a></li>
   <li><a href="https://loop.frontiersin.org/people/1132815">Loop</a></li>
   <li><a href="https://sciprofiles.com/profile/marco-bilucaglia/">SciProfiles</a></li>
-  {%- if site.data.profile.links.linkedin -%}
-    <li><a href="{{ site.data.profile.links.linkedin }}">LinkedIn</a></li>
+  {%- if site.data.profile.linkedin -%}
+    <li><a href="{{ site.data.profile.linkedin }}">LinkedIn</a></li>
   {%- endif -%}
 
 </ul>
