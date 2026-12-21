@@ -1,6 +1,6 @@
 {
-  "citations": 725,
-  "citations_recent": 618,
+  "citations": 731,
+  "citations_recent": 624,
   "h_index": 16,
   "h_index_recent": 15,
   "i10_index": 25,
@@ -24,8 +24,8 @@
     "russo2023",
     "Russo2021b",
     "Bilucaglia2019b",
-    "Tressoldi2014b",
     "bilucaglia2024",
+    "Tressoldi2014b",
     "valesi2023",
     "Russo2021",
     "accardi2025",
@@ -36,8 +36,8 @@
     "Laureanti2021",
     "Casiraghi2025pasta",
     "bilucaglia2025c",
-    "casiraghi2025neuronudge",
     "pasta2023",
+    "casiraghi2025neuronudge",
     "Gannuscio2025",
     "bilucaglia2022",
     "Tressoldi2014b",
@@ -119,7 +119,7 @@
       "bibtex_key": "micheletto2025",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 41,
+      "citations": 42,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
       "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
       "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
@@ -141,7 +141,7 @@
       "bibtex_key": "Bilucaglia2020a",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:RYcK_YlVTxYC",
-      "citations": 35,
+      "citations": 36,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:RYcK_YlVTxYC",
       "publication": "F1000Research 9, 173, 2021",
       "title": "Applying machine learning EEG signal classification to emotion related brain anticipatory activity",
@@ -163,7 +163,7 @@
       "bibtex_key": "zito2022",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:tKAzc9rXhukC",
-      "citations": 30,
+      "citations": 31,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:tKAzc9rXhukC",
       "publication": "Frontiers in Psychology 13, 965499, 2022",
       "title": "From Virtual Reality to Augmented Reality: a neuromarketing perspective",
@@ -207,7 +207,7 @@
       "bibtex_key": "russo2023",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:hMsQuOkrut0C",
-      "citations": 24,
+      "citations": 25,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:hMsQuOkrut0C",
       "publication": "Frontiers in Psychology 14, 1238879, 2023",
       "title": "Neuroselling: applying neuroscience to selling for a new business perspective. An analysis on teleshopping advertising",
@@ -236,6 +236,17 @@
       "year": "2019"
     },
     {
+      "authors": "M Bilucaglia, M Zito, A Fici, C Casiraghi, F Rivetti, M Bellati, V Russo",
+      "bibtex_key": "bilucaglia2024",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:LI9QrySNdTsC",
+      "citations": 16,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:LI9QrySNdTsC",
+      "publication": "Frontiers in Human Neuroscience 18, 1347327, 2024",
+      "title": "I DARE: IULM Dataset of Affective Responses",
+      "year": "2024"
+    },
+    {
       "authors": "PE Tressoldi, L Pederzoli, M Bilucaglia, P Caini, P Fedele, A Ferrini, ...",
       "bibtex_key": "Tressoldi2014b",
       "bibtex_match_score": 1.0,
@@ -245,17 +256,6 @@
       "publication": "F1000Research 2014 (3), 182, 2014",
       "title": "Brain-to-Brain (mind-to-mind) interaction at distance: a confirmatory study",
       "year": "2014"
-    },
-    {
-      "authors": "M Bilucaglia, M Zito, A Fici, C Casiraghi, F Rivetti, M Bellati, V Russo",
-      "bibtex_key": "bilucaglia2024",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:LI9QrySNdTsC",
-      "citations": 15,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:LI9QrySNdTsC",
-      "publication": "Frontiers in Human Neuroscience 18, 1347327, 2024",
-      "title": "I DARE: IULM Dataset of Affective Responses",
-      "year": "2024"
     },
     {
       "authors": "R Valesi, G Gabrielli, M Zito, M Bellati, M Bilucaglia, A Caponetto, A Fici, ...",
@@ -377,6 +377,17 @@
       "year": "2025"
     },
     {
+      "authors": "C Pasta, V Russo, M Bilucaglia, G Licitra, G Mangione, V Micheletto, ...",
+      "bibtex_key": "pasta2023",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:L7CI7m0gUJcC",
+      "citations": 7,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:L7CI7m0gUJcC",
+      "publication": "Foods 12 (14), 2754, 2023",
+      "title": "Can Traditional Food Product Communication Convey Safety to the Younger Generations? The Role of Sustainable Packaging",
+      "year": "2023"
+    },
+    {
       "authors": "C Casiraghi, S Chiarelli, G Gifuni, A Fici, M Bilucaglia, AC Jacomuzzi, ...",
       "bibtex_key": "casiraghi2025neuronudge",
       "bibtex_match_score": 1.0,
@@ -386,17 +397,6 @@
       "publication": "PloS one 20 (6), e0325804, 2025",
       "title": "How to nudge students toward healthier snacks? Consumer neuroscience insights on multisensory nudge interventions in university vending machines",
       "year": "2025"
-    },
-    {
-      "authors": "C Pasta, V Russo, M Bilucaglia, G Licitra, G Mangione, V Micheletto, ...",
-      "bibtex_key": "pasta2023",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:L7CI7m0gUJcC",
-      "citations": 6,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:L7CI7m0gUJcC",
-      "publication": "Foods 12 (14), 2754, 2023",
-      "title": "Can Traditional Food Product Communication Convey Safety to the Younger Generations? The Role of Sustainable Packaging",
-      "year": "2023"
     },
     {
       "authors": "R Gannuscio, G Gifuni, G Maniaci, D Bongiorno, S Indelicato, C Lino, ...",
@@ -940,12 +940,12 @@
       "bibtex_key": "micheletto2025",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 41,
+      "citations": 42,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
       "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
       "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
       "year": "2025"
     }
   ],
-  "updated_at": "2026-12-14T22:38:06+00:00"
+  "updated_at": "2026-12-21T12:58:50+00:00"
 }
