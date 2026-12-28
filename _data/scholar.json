@@ -1,6 +1,6 @@
 {
-  "citations": 731,
-  "citations_recent": 624,
+  "citations": 733,
+  "citations_recent": 625,
   "h_index": 16,
   "h_index_recent": 15,
   "i10_index": 25,
@@ -11,8 +11,8 @@
   "publication_metrics_matched_keys": [
     "zito2021",
     "fici2024",
-    "Laureanti2020",
     "Giroldini2016b",
+    "Laureanti2020",
     "micheletto2025",
     "russo2022",
     "Bilucaglia2020a",
@@ -66,7 +66,8 @@
     "Columbano2023npe",
     "Bellati2022aip",
     "Circi2022aip",
-    "pederzoli2022"
+    "pederzoli2022",
+    "bilucaglia2025c"
   ],
   "recent_period": "Since 2021",
   "scholar_articles": [
@@ -86,11 +87,22 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 53,
+      "citations": 54,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
       "year": "2024"
+    },
+    {
+      "authors": "W Giroldini, L Pederzoli, M Bilucaglia, S Melloni, P Tressoldi",
+      "bibtex_key": "Giroldini2016b",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:d1gkVwhDpl0C",
+      "citations": 44,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:d1gkVwhDpl0C",
+      "publication": "EURASIP Journal on Bioinformatics and Systems Biology 2016 (1), 11, 2016",
+      "title": "A new method to detect event-related potentials based on Pearson’s correlation",
+      "year": "2016"
     },
     {
       "authors": "R Laureanti, M Bilucaglia, M Zito, R Circi, A Fici, F Rivetti, R Valesi, ...",
@@ -104,22 +116,11 @@
       "year": "2020"
     },
     {
-      "authors": "W Giroldini, L Pederzoli, M Bilucaglia, S Melloni, P Tressoldi",
-      "bibtex_key": "Giroldini2016b",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:d1gkVwhDpl0C",
-      "citations": 43,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:d1gkVwhDpl0C",
-      "publication": "EURASIP Journal on Bioinformatics and Systems Biology 2016 (1), 11, 2016",
-      "title": "A new method to detect event-related potentials based on Pearson’s correlation",
-      "year": "2016"
-    },
-    {
       "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
       "bibtex_key": "micheletto2025",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 42,
+      "citations": 41,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
       "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
       "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
@@ -370,7 +371,7 @@
       "bibtex_key": "bilucaglia2025c",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:nVrZBo8bIpAC",
-      "citations": 7,
+      "citations": 8,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:nVrZBo8bIpAC",
       "publication": "Frontiers in Human Neuroscience 19, 1638225, 2025",
       "title": "Editorial: Machine-Learning/Deep-Learning methods in Neuromarketing and Consumer Neuroscience",
@@ -878,6 +879,17 @@
       "publication": "XVII Congresso Nazionale AIP - Sezione di Psicologia per le Organizzazioni, 44, 2019",
       "title": "Neuroscienze e colore: un aiuto per performance e benessere",
       "year": "2019"
+    },
+    {
+      "authors": "M Bilucaglia, A Fici, TZ Ramsøy, PJ Zak, M Zito, V Russo",
+      "bibtex_key": "bilucaglia2025c",
+      "bibtex_match_score": 0.891,
+      "citation_id": "RvAqXUIAAAAJ:LdasjJ6CEcoC",
+      "citations": 0,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:LdasjJ6CEcoC",
+      "publication": "Frontiers in Human Neuroscience 20, 2081124, 0",
+      "title": "Machine-Learning/Deep-Learning methods in Neuromarketing and Consumer Neuroscience-Volume II",
+      "year": ""
     }
   ],
   "scholar_id": "RvAqXUIAAAAJ",
@@ -886,8 +898,8 @@
   "top_cited_bibtex_keys": [
     "zito2021",
     "fici2024",
-    "Laureanti2020",
     "Giroldini2016b",
+    "Laureanti2020",
     "micheletto2025"
   ],
   "top_cited_papers": [
@@ -907,11 +919,22 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 53,
+      "citations": 54,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
       "year": "2024"
+    },
+    {
+      "authors": "W Giroldini, L Pederzoli, M Bilucaglia, S Melloni, P Tressoldi",
+      "bibtex_key": "Giroldini2016b",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:d1gkVwhDpl0C",
+      "citations": 44,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:d1gkVwhDpl0C",
+      "publication": "EURASIP Journal on Bioinformatics and Systems Biology 2016 (1), 11, 2016",
+      "title": "A new method to detect event-related potentials based on Pearson’s correlation",
+      "year": "2016"
     },
     {
       "authors": "R Laureanti, M Bilucaglia, M Zito, R Circi, A Fici, F Rivetti, R Valesi, ...",
@@ -925,27 +948,16 @@
       "year": "2020"
     },
     {
-      "authors": "W Giroldini, L Pederzoli, M Bilucaglia, S Melloni, P Tressoldi",
-      "bibtex_key": "Giroldini2016b",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:d1gkVwhDpl0C",
-      "citations": 43,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:d1gkVwhDpl0C",
-      "publication": "EURASIP Journal on Bioinformatics and Systems Biology 2016 (1), 11, 2016",
-      "title": "A new method to detect event-related potentials based on Pearson’s correlation",
-      "year": "2016"
-    },
-    {
       "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
       "bibtex_key": "micheletto2025",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 42,
+      "citations": 41,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
       "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
       "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
       "year": "2025"
     }
   ],
-  "updated_at": "2026-12-21T12:58:50+00:00"
+  "updated_at": "2026-12-28T14:16:44+00:00"
 }
