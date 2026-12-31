@@ -1,6 +1,6 @@
 {
-  "citations": 733,
-  "citations_recent": 625,
+  "citations": 738,
+  "citations_recent": 630,
   "h_index": 16,
   "h_index_recent": 15,
   "i10_index": 25,
@@ -11,9 +11,9 @@
   "publication_metrics_matched_keys": [
     "zito2021",
     "fici2024",
+    "micheletto2025",
     "Giroldini2016b",
     "Laureanti2020",
-    "micheletto2025",
     "russo2022",
     "Bilucaglia2020a",
     "Giroldini2016",
@@ -30,8 +30,8 @@
     "Russo2021",
     "accardi2025",
     "bilucaglia2025ACAIN",
-    "Bilucaglia2021",
     "bilucaglia2025a",
+    "Bilucaglia2021",
     "Gabrielli2020",
     "Laureanti2021",
     "Casiraghi2025pasta",
@@ -87,11 +87,22 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 54,
+      "citations": 55,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
       "year": "2024"
+    },
+    {
+      "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
+      "bibtex_key": "micheletto2025",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "citations": 44,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
+      "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
+      "year": "2025"
     },
     {
       "authors": "W Giroldini, L Pederzoli, M Bilucaglia, S Melloni, P Tressoldi",
@@ -114,17 +125,6 @@
       "publication": "2020 42nd Annual International Conference of the IEEE Engineering in …, 2020",
       "title": "Emotion assessment using Machine Learning and low-cost wearable devices",
       "year": "2020"
-    },
-    {
-      "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
-      "bibtex_key": "micheletto2025",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 41,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
-      "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
-      "year": "2025"
     },
     {
       "authors": "V Russo, M Bilucaglia, R Circi, M Bellati, R Valesi, R Laureanti, G Licitra, ...",
@@ -312,6 +312,17 @@
       "year": "2025"
     },
     {
+      "authors": "M Bilucaglia, M Bellati, A Fici, V Russo, M Zito",
+      "bibtex_key": "bilucaglia2025a",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:2tRrZ1ZAMYUC",
+      "citations": 11,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:2tRrZ1ZAMYUC",
+      "publication": "Frontiers in Human Neuroscience 19, 1661214, 2025",
+      "title": "Tuning into Flavour: Predicting Coffee Sensory Attributes from EEG with Boosted-Tree Regression Models",
+      "year": "2025"
+    },
+    {
       "authors": "M Bilucaglia, R Laureanti, M Zito, R Circi, A Fici, V Russo, LT Mainardi",
       "bibtex_key": "Bilucaglia2021",
       "bibtex_match_score": 1.0,
@@ -321,17 +332,6 @@
       "publication": "2021 43rd Annual International Conference of the IEEE Engineering in …, 2021",
       "title": "It’s a Question of Methods: Computational Factors Influencing the Frontal Asymmetry in Measuring the Emotional Valence",
       "year": "2021"
-    },
-    {
-      "authors": "M Bilucaglia, M Bellati, A Fici, V Russo, M Zito",
-      "bibtex_key": "bilucaglia2025a",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:2tRrZ1ZAMYUC",
-      "citations": 10,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:2tRrZ1ZAMYUC",
-      "publication": "Frontiers in Human Neuroscience 19, 1661214, 2025",
-      "title": "Tuning into Flavour: Predicting Coffee Sensory Attributes from EEG with Boosted-Tree Regression Models",
-      "year": "2025"
     },
     {
       "authors": "G Gabrielli, M Bilucaglia, M Zito, R Laureanti, A Caponetto, R Circi, A Fici, ...",
@@ -898,9 +898,9 @@
   "top_cited_bibtex_keys": [
     "zito2021",
     "fici2024",
+    "micheletto2025",
     "Giroldini2016b",
-    "Laureanti2020",
-    "micheletto2025"
+    "Laureanti2020"
   ],
   "top_cited_papers": [
     {
@@ -919,11 +919,22 @@
       "bibtex_key": "fici2024",
       "bibtex_match_score": 1.0,
       "citation_id": "RvAqXUIAAAAJ:Ri6SYOTghG4C",
-      "citations": 54,
+      "citations": 55,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:Ri6SYOTghG4C",
       "publication": "Behavioral Sciences 14 (7), 596, 2024",
       "title": "From E-Commerce to the Metaverse: A Neuroscientific Analysis of Digital Consumer Behavior",
       "year": "2024"
+    },
+    {
+      "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
+      "bibtex_key": "micheletto2025",
+      "bibtex_match_score": 1.0,
+      "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "citations": 44,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
+      "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
+      "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
+      "year": "2025"
     },
     {
       "authors": "W Giroldini, L Pederzoli, M Bilucaglia, S Melloni, P Tressoldi",
@@ -946,18 +957,7 @@
       "publication": "2020 42nd Annual International Conference of the IEEE Engineering in …, 2020",
       "title": "Emotion assessment using Machine Learning and low-cost wearable devices",
       "year": "2020"
-    },
-    {
-      "authors": "V Micheletto, S Accardi, A Fici, F Piccoli, C Rossi, M Bilucaglia, V Russo, ...",
-      "bibtex_key": "micheletto2025",
-      "bibtex_match_score": 1.0,
-      "citation_id": "RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "citations": 41,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=RvAqXUIAAAAJ&pagesize=100&citation_for_view=RvAqXUIAAAAJ:fFSKOagxvKUC",
-      "publication": "Frontiers in Virtual Reality 6, 1515937, 2025",
-      "title": "Enjoy it! Cosmetic try-on apps and augmented reality, the impact of enjoyment, informativeness and ease of use.",
-      "year": "2025"
     }
   ],
-  "updated_at": "2026-12-28T14:16:44+00:00"
+  "updated_at": "2026-12-31T11:49:05+00:00"
 }
